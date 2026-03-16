@@ -1,0 +1,15 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Phishing URL Checker</title>
+    <link rel="stylesheet" type="text/css" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <h1>Phishing Website Detector</h1>
+    <form method="POST">
+        <input type="text" name="url" placeholder="Paste suspicious link here" required>
+        <button type="submit">Check URL</button>
+    </form>
+    <div id="result">{{ result }}</div>
+</body>
+</html>
